@@ -13,8 +13,6 @@ setup_aws_auth() {
     read -s -p "Enter current secret-key: " AWS_SECRET_ACCESS_KEY
     echo ""
     
-    # Exporting these variables tells the AWS CLI to use them temporarily 
-    # for this script session, without writing them to your hard drive.
     export AWS_ACCESS_KEY_ID
     export AWS_SECRET_ACCESS_KEY
     export AWS_DEFAULT_REGION="$REGION"
